@@ -190,3 +190,133 @@ practical 29
     </ul>
 </body>
 </html>
+
+
+precticle 37
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Practical 37</title>
+</head>
+<body>
+    <script>
+        var now = new Date();
+        document.write("Current date and time: " + now);
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<body>
+    <h2 id="clock"></h2>
+
+    <script>
+        function showTime() {
+            var now = new Date();
+            document.getElementById("clock").innerHTML =
+                now.toLocaleTimeString();
+        }
+
+        setInterval(showTime, 1000);
+        showTime();
+    </script>
+</body>
+</html> 
+
+<!DOCTYPE html>
+<html>
+<body>
+    <script>
+        var now = new Date();
+
+        document.write("Date: " + now.toLocaleDateString("en-IN"));
+        document.write("<br>");
+        document.write("Time: " + now.toLocaleTimeString());
+        document.write("<br>");
+        document.write("Year: " + now.getFullYear());
+    </script>
+</body>
+</html>
+
+prectile 38
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Practical 38</title>
+</head>
+<body>
+
+    <form onsubmit="return validateForm()">
+        Name:
+        <input type="text" id="username">
+        <br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <script>
+        function validateForm() {
+            var name = document.getElementById("username").value;
+
+            if (name == "") {
+                alert("Name is required!");
+                return false;
+            }
+
+            return true;
+        }
+
+        var now = new Date();
+        document.write("Current date and time: " + now);
+    </script>
+
+</body>
+</html>
+
+precticle 40
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Practical 40</title>
+</head>
+<body>
+    <script>
+      var num= 8
+      if (num%2==0)
+      document.write(num+" is even");
+      else
+      document.write(num + " is odd")
+    </script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Practical 40</title>
+</head>
+<body>
+
+    <script>
+        var num = prompt("Enter a number:");
+
+        num = Number(num);
+
+        if (num % 2 == 0) {
+            document.write(num + " is even");
+        }
+        else {
+            document.write(num + " is odd");
+        }
+    </script>
+
+</body>
+</html>
+
+
