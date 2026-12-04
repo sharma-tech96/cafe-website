@@ -587,12 +587,58 @@ int main()
 
     return 0;
 }
+ call by value copies the value from actual parametre  to formal parametres 
+
+call by refrence 
+Original values are changed because pointers access the original variables.
+In call by reference we actually pass the address not value.
 
 
 
+#include <stdio.h>
+
+void change_value(int *x)
+{
+    *x = 100;
+
+    printf("Value of x: %d\n", *x);
+}
+
+int main()
+{
+    int a = 10;
+
+    change_value(&a);
+
+    printf("Value of a: %d\n", a);
+
+    return 0;
+}
 
 
+#include <stdio.h>
 
+void test(int *x, int *y)
+{
+    *x += 5;
+    *y *= 2;
+
+    printf("Value of x and y: %d %d\n", *x, *y);
+}
+
+int main()
+{
+    int a = 3, b = 4;
+
+    test(&a, &b);
+
+    printf("Value of a and b: %d %d\n", a, b);
+
+    return 0;
+}
+
+
+swapping in pointer
 
 
 
