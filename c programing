@@ -541,6 +541,53 @@ int main()
 }
 
 
+call by  value and call by refrence
+
+#include <stdio.h>
+
+void change(int a)
+{
+    a = 50;
+    printf("Inside function: %d\n", a);
+}
+
+int main()
+{
+    int x = 10;
+
+    printf("Before function: %d\n", x);
+
+    change(x);
+
+    printf("After function: %d\n", x);
+
+    return 0;
+}
+
+
+
+
+#include <stdio.h>
+
+void test(int x, int y)
+{
+    x += 5;
+    y *= 2;
+
+    printf("Value of x and y: %d %d\n", x, y);
+}
+
+int main()
+{
+    int a = 3, b = 4;
+
+    test(a, b);
+
+    printf("Value of a and b: %d %d\n", a, b);
+
+    return 0;
+}
+
 
 
 
