@@ -463,6 +463,82 @@ int add(int a, int b)
 
     return sum;
 }
+ pointer 
+
+fetching data using pointer 
+ 
+#include <stdio.h>
+
+int main()
+{
+    int x = 10;
+    int *y;
+
+    printf("%d\n", x);
+    printf("%u\n", &x);
+    printf("%d\n", *y);
+    printf("%d\n", &y);
+
+    return 0;
+}
+
+add two number using pointer
+
+
+#include <stdio.h>
+
+int main()
+{
+    int x, z, sum;
+    int *y, *p;
+
+    printf("Enter first number: ");
+    scanf("%d", &x);
+
+    printf("Enter second number: ");
+    scanf("%d", &z);
+
+    y = &x;
+    p = &z;
+
+    sum = *y + *p;
+
+    printf("Sum = %d", sum);
+
+    return 0;
+}
+
+pointer with arrayy 
+
+
+#include <stdio.h>
+
+int main()
+{
+    int arr[9];
+    int *ptr;
+    int i;
+
+    ptr = arr;
+
+    printf("Enter 9 elements:\n");
+
+    for(i = 0; i < 9; i++)
+    {
+        scanf("%d", &arr[i]);
+    }
+
+    ptr = &arr[0];
+
+    printf("\nArray elements are:\n");
+
+    for(i = 0; i < 9; i++)
+    {
+        printf("%d\n", *(ptr + i));
+    }
+
+    return 0;
+}
 
 
 
